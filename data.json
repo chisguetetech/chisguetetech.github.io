@@ -1,0 +1,157 @@
+{
+  "canal": {
+    "nombre": "ChisgueteTech",
+    "lema": "Ciberseguridad · Apple · Soluciones IT",
+    "youtube": "https://www.youtube.com/@ChisgueteTech",
+    "tiktok": "https://www.tiktok.com/@chisguetetech"
+  },
+  "series": {
+    "estudio": { "nombre": "Estudia con IA", "estilo": "cuaderno" },
+    "ciber": { "nombre": "Ciberseguridad" },
+    "apple": { "nombre": "Apple" },
+    "it": { "nombre": "Soluciones IT" }
+  },
+  "videos": [
+    {
+      "id": "guias-estudio",
+      "titulo": "Crea tu GUÍA DE ESTUDIO con IA (Claude): tarjetas, test y repaso de fallos",
+      "url": "https://www.youtube.com/watch?v=L-54unWPL5c",
+      "serie": "estudio",
+      "fecha": "Diciembre 2026",
+      "miniatura": "img/guias-estudio.jpg",
+      "resumen": "De un PDF, fotos de apuntes o un zip a una página con teoría, tarjetas que se voltean, test con nota y una pestaña que te entrena solo en tus fallos."
+    },
+    {
+      "id": "estafas",
+      "titulo": "¿Tu correo está filtrado? Míralo en 10 segundos + 3 estafas que le llegan a todos",
+      "url": "https://www.youtube.com/watch?v=ERwKze8JuLo",
+      "serie": "ciber",
+      "fecha": "Noviembre 2026",
+      "miniatura": "img/estafas.jpg",
+      "resumen": "El correo de «te he grabado con tu webcam», el SMS falso del paquete y el falso comprador de Wallapop. Cómo comprobar si tu correo está filtrado y protegerlo con doble factor."
+    },
+    {
+      "id": "smart-tv",
+      "titulo": "Limpia tu Smart TV con CleanYourTV e IA | Paso a paso y antes/después",
+      "url": "https://www.youtube.com/watch?v=fIafkftG204",
+      "serie": "it",
+      "fecha": "Noviembre 2026",
+      "miniatura": "img/smart-tv.jpg",
+      "resumen": "Copia de seguridad, limpieza de las apps que no usas y una pantalla de inicio nueva, con una IA y el proyecto libre CleanYourTV."
+    },
+    {
+      "id": "palo-alto",
+      "titulo": "Cómo actualizar Palo Alto en HA Activo-Pasivo | PAN-OS paso a paso",
+      "url": "https://www.youtube.com/watch?v=Eq5gsO8dfAo",
+      "serie": "ciber",
+      "fecha": "Noviembre 2026",
+      "miniatura": "img/palo-alto.jpg",
+      "resumen": "Actualizar PAN-OS en un clúster en alta disponibilidad: comprobaciones previas, reinicio controlado de cada firewall y validación de la sincronización."
+    },
+    {
+      "id": "itunes",
+      "titulo": "iTunes no pudo restaurar el iPhone | SOLUCIÓN REAL: Recuperé 225 GB",
+      "url": "https://www.youtube.com/watch?v=v8J5JeVgPkc",
+      "serie": "apple",
+      "fecha": "Octubre 2026",
+      "miniatura": "img/itunes.jpg",
+      "resumen": "Cómo pasé la copia de seguridad de iTunes a Dispositivos Apple en Windows 11 para que la restauración terminara."
+    },
+    {
+      "id": "clockology-instalar",
+      "clasico": true,
+      "titulo": "¿Cómo instalar carátulas Apple Watch gratis? Clockology sin jailbreak",
+      "url": "https://www.youtube.com/watch?v=EZ9bat6y8F8",
+      "serie": "apple",
+      "fecha": "2020",
+      "vistas": "88 K visualizaciones",
+      "miniatura": "img/clockology-instalar.jpg"
+    },
+    {
+      "id": "windows-contrasena",
+      "clasico": true,
+      "titulo": "Borrar la contraseña de un usuario de Windows y habilitar el administrador (Lazesoft Recovery)",
+      "url": "https://www.youtube.com/watch?v=Ie4TMYLhvr8",
+      "serie": "it",
+      "fecha": "2020",
+      "vistas": "67 K visualizaciones",
+      "miniatura": "img/windows-contrasena.jpg"
+    },
+    {
+      "id": "clockology-fijar",
+      "clasico": true,
+      "titulo": "¿Cómo fijar las carátulas en Clockology?",
+      "url": "https://www.youtube.com/watch?v=lfru6PwX8wM",
+      "serie": "apple",
+      "fecha": "2021",
+      "vistas": "37 K visualizaciones",
+      "miniatura": "img/clockology-fijar.jpg"
+    },
+    {
+      "id": "reparar-video",
+      "clasico": true,
+      "titulo": "Reparar vídeos MP4 y MOV dañados",
+      "url": "https://www.youtube.com/watch?v=9OFYBkyq_0Q",
+      "serie": "it",
+      "fecha": "2020",
+      "vistas": "16 K visualizaciones",
+      "miniatura": "img/reparar-video.jpg"
+    }
+  ],
+  "recursos": [
+    {
+      "tipo": "enlace",
+      "video": "guias-estudio",
+      "serie": "estudio",
+      "titulo": "Skill «Página de estudio interactiva» para Claude",
+      "descripcion": "Gratis. Convierte tu PDF, fotos de apuntes o zip en una página con teoría, tarjetas, test y «Mis fallos». Funciona en el plan gratis y en los de pago.",
+      "url": "https://github.com/chisguetetech/pagina-estudio-interactiva/raw/main/pagina-estudio-interactiva.zip",
+      "boton": "Descargar el zip",
+      "url2": "https://github.com/chisguetetech/pagina-estudio-interactiva",
+      "boton2": "Ver en GitHub",
+      "pasos": [
+        "En Claude: Ajustes → Capacidades → activa «Crear y editar archivos».",
+        "Ajustes → Plugins → Añadir → Subir plugin.",
+        "Arrastra el zip tal cual, sin descomprimirlo."
+      ]
+    },
+    {
+      "tipo": "prompt",
+      "video": "guias-estudio",
+      "serie": "estudio",
+      "titulo": "El prompt de la guía de estudio",
+      "descripcion": "Adjunta tu material, pega el prompt y cambia lo que va entre corchetes.",
+      "texto": "Te adjunto [mi material: PDF, fotos o zip]. Créame con él una página de estudio para [curso y asignatura]: resumen de la teoría usando solo lo que trae el material y sus imágenes originales, tarjetas de memoria, y un test con corrección y una pestaña de repaso de los fallos. Publícala como artefacto para poder compartirla con un enlace, y dame también el archivo HTML."
+    },
+    {
+      "tipo": "enlace",
+      "video": "estafas",
+      "serie": "ciber",
+      "etiqueta": "Herramienta",
+      "titulo": "¿Tu correo está filtrado? Have I Been Pwned",
+      "descripcion": "Escribe tu correo y te dice en qué filtraciones aparece. Si sale, cambia esa contraseña y activa el doble factor con una app de autenticación.",
+      "url": "https://haveibeenpwned.com/",
+      "boton": "Comprobar mi correo"
+    },
+    {
+      "tipo": "enlace",
+      "video": "smart-tv",
+      "serie": "it",
+      "etiqueta": "Proyecto",
+      "titulo": "CleanYourTV (GitHub)",
+      "descripcion": "El proyecto libre que usé para limpiar la Smart TV con una IA. Haz siempre la copia de seguridad antes de tocar nada.",
+      "url": "https://github.com/Gathin23/cleanyourtv",
+      "boton": "Abrir en GitHub"
+    },
+    {
+      "tipo": "codigo",
+      "video": "itunes",
+      "serie": "apple",
+      "etiqueta": "Comandos",
+      "titulo": "Comandos para pasar la copia de iTunes a Dispositivos Apple",
+      "descripcion": "Antes de nada, guarda aparte una copia del respaldo original. Ejecuta los comandos de uno en uno en el Símbolo del sistema, y el segundo solo si esa carpeta está vacía. Después reinicia Windows y el iPhone y abre Dispositivos Apple.",
+      "texto": "dir \"%USERPROFILE%\\Apple\\MobileSync\\Backup\"\n\nrmdir \"%USERPROFILE%\\Apple\\MobileSync\\Backup\"\n\nmove \"%APPDATA%\\Apple Computer\\MobileSync\\Backup\" \"%USERPROFILE%\\Apple\\MobileSync\\Backup\"",
+      "botonCopiar": "Copiar los comandos"
+    }
+  ]
+}

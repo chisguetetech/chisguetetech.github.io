@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChisgueteTech · Vídeos, descargas y prompts</title>
+<meta name="description" content="Todos los enlaces del canal ChisgueteTech: vídeos de ciberseguridad, Apple y soluciones IT, descargas y prompts.">
+<meta name="theme-color" content="#0b1210">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ChisgueteTech">
+<meta property="og:title" content="ChisgueteTech · Vídeos, descargas y prompts">
+<meta property="og:description" content="Ciberseguridad, Apple y soluciones IT, explicadas fácil. Aquí tienes los vídeos, las descargas y los prompts.">
+<meta property="og:url" content="https://chisguetetech.github.io/">
+<meta property="og:image" content="https://chisguetetech.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a creator's link-in-bio, friendly and direct
+   IDEA a circuit board: the channel's shield logo wired to every video and download
+   PICTURE the header band, green traces running out of the logo across the board
+   COLOUR night board #0b1210, channel green #3EE6A0; the study series in indigo and orange notebook paper
+   TYPE Nunito 900 (the channel's rounded lettering) + Inter
+   LAYOUT one centred column up to 720px on every screen; header band full width, sticky tabs */
+:root{color-scheme:dark;--bg:#0b1210;--panel:#121c19;--line:#22332e;--ink:#e9f3ef;--mut:#a3b8b0;--g:#3EE6A0;--gd:#0a2a1e;--ind:#3730a3;--ink2:#1e1b4b;--or:#f97316}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:720px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px))}
+header{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(120% 90% at 50% 0%,#12382a 0%,var(--bg) 70%)}
+#board{position:absolute;inset:0;width:100%;height:100%}
+.hd{position:relative;padding:36px 0 28px;text-align:center}
+.logo{width:120px;height:128px;border-radius:26px;object-fit:cover;border:2px solid var(--g);box-shadow:0 0 0 6px #3ee6a01f,0 0 48px #3ee6a055,0 10px 30px #000a;background:#173a2c}
+.feat{border-color:#3ee6a066;box-shadow:0 0 0 1px #3ee6a033,0 18px 40px #0008}
+.feat h2{font-size:clamp(22px,4.6vw,27px)}
+.new{background:var(--g);color:#06261a;font:900 13px/1 Nunito,sans-serif;padding:7px 11px;border-radius:999px;box-shadow:0 4px 14px #000a}
+.soc{display:flex;gap:10px;justify-content:center;margin:0 0 12px}
+.soc a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);color:var(--ink)}
+.soc a:hover{border-color:var(--g);color:var(--g)}
+.soc svg{width:20px;height:20px}
+h1{font:900 clamp(34px,8vw,48px)/1.05 Nunito,system-ui,sans-serif;letter-spacing:-.02em;margin:14px 0 4px}
+h1 b{color:var(--g)}
+.lema{margin:0;color:var(--mut);font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:999px;font:800 16px/1.1 Nunito,system-ui,sans-serif;text-decoration:none;border:2px solid var(--g);cursor:pointer;transition:transform .15s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.pri{background:var(--g);color:#06261a}
+.btn.sec{background:#0b1210cc;color:var(--ink)}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,.tab:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.tabs{position:sticky;top:0;z-index:5;background:#0b1210f2;backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.tabs .wrap{display:flex;gap:6px;padding-block:10px}
+.tab{flex:1;min-height:46px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--mut);font:800 16px/1.1 Nunito,system-ui,sans-serif;cursor:pointer;padding:8px 10px}
+.tab[aria-selected=true]{background:var(--g);border-color:var(--g);color:#06261a}
+.tab small{font:600 13px Inter,sans-serif;opacity:.8;margin-left:4px}
+main{padding:22px 0 40px}
+.list{display:grid;gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.thumb{display:block;position:relative;aspect-ratio:16/9;background:#16241f}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.play{position:absolute;right:12px;bottom:12px;width:52px;height:52px;border-radius:50%;background:var(--g);display:grid;place-items:center;box-shadow:0 6px 18px #000a}
+.play svg{width:22px;height:22px;margin-left:3px}
+.body{padding:16px 18px 18px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--mut)}
+.chip{display:inline-block;padding:3px 10px;border-radius:999px;font:800 13px/1.4 Nunito,sans-serif}
+.chip.estudio{background:var(--ind);color:#fff;box-shadow:inset 0 -3px 0 var(--or)}
+.chip.otra{background:var(--gd);color:var(--g)}
+h2{font:800 21px/1.2 Nunito,system-ui,sans-serif;margin:8px 0 6px;text-wrap:balance}
+h2 a{text-decoration:none}
+h2 a:hover{text-decoration:underline}
+.body p{margin:0 0 14px;color:var(--mut)}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.acts .btn{padding:8px 16px;min-height:44px;font-size:15px}
+.nb{background-color:#fdfdfb;color:var(--ink2);border:0;position:relative;padding-top:22px;background-image:linear-gradient(90deg,transparent 30px,#f9731655 30px,#f9731655 32px,transparent 32px),linear-gradient(#4f46e514 1px,transparent 1px),linear-gradient(90deg,#4f46e514 1px,transparent 1px);background-size:100% 100%,22px 22px,22px 22px}
+.nb::before{content:"";position:absolute;top:8px;left:44px;right:20px;height:10px;background:radial-gradient(circle at 5px 5px,#1e1b4b 3.5px,transparent 4px) 0 0/26px 10px repeat-x;opacity:.75}
+.nb .body{padding-left:46px}
+.nb .body p,.nb .meta{color:#3f3d6e}
+.nb h2{color:var(--ink2)}
+.nb .btn.pri{background:var(--ind);border-color:var(--ind);color:#fff}
+.nb .btn.sec{background:#fff;border-color:var(--ind);color:var(--ink2)}
+.nb .chip.estudio{box-shadow:inset 0 -3px 0 var(--or)}
+.res:not(.nb){background:var(--panel)}
+.res .body{padding-top:18px}
+ol.steps{margin:0 0 16px;padding-left:1.3em}
+ol.steps li{margin:4px 0}
+ol.steps li::marker{font-weight:800;color:var(--or)}
+.prompt{background:#fff;border:2px dashed #4f46e566;border-radius:12px;padding:14px 16px;margin:0 0 14px;color:var(--ink2);white-space:pre-wrap;overflow-wrap:anywhere}
+.prompt mark{background:#fed7aa;color:#7c2d12;border-radius:4px;padding:0 3px}
+.res:not(.nb) .prompt{background:#0b1210;color:var(--ink);border-color:var(--line)}
+.from{font-size:14px;margin-top:12px}
+.from a{color:inherit;font-weight:600}
+.ok{font:600 14px Inter,sans-serif;align-self:center}
+.sh{font:800 22px/1.2 Nunito,system-ui,sans-serif;margin:10px 0 -4px;color:var(--g)}
+.grid2{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.mini h2{font-size:18px}
+.mini .play{width:42px;height:42px}
+.code{font:14px/1.6 ui-monospace,Consolas,monospace;overflow-x:auto;overflow-wrap:normal;white-space:pre;margin-top:0}
+.res:not(.nb) .btn.pri{color:#06261a}
+.flash{animation:fl 1.6s ease-out}
+@keyframes fl{0%{box-shadow:0 0 0 4px var(--g)}100%{box-shadow:0 0 0 0 transparent}}
+.empty{color:var(--mut);text-align:center;padding:30px 0}
+footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px;text-align:center;padding:22px 0 calc(28px + env(safe-area-inset-bottom,0px))}
+@media(max-width:520px){.lg{display:none}}
+@media(max-width:420px){.body{padding:14px 14px 16px}.nb .body{padding-left:40px}.acts .btn{flex:1 1 auto}}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}.flash{animation:none}}
+</style>
+</head>
+<body>
+<header>
+  <svg id="board" aria-hidden="true"></svg>
+  <div class="wrap hd">
+    <img class="logo" src="img/logo.jpg" alt="Logo de ChisgueteTech: un escudo con las letras CT">
+    <h1 id="nombre">Chisguete<b>Tech</b></h1>
+    <p class="lema" id="lema">Ciberseguridad · Apple · Soluciones IT</p>
+    <div class="cta" id="cta"></div>
+  </div>
+</header>
+<nav class="tabs" aria-label="Secciones">
+  <div class="wrap" role="tablist">
+    <button class="tab" role="tab" id="t-videos" data-v="videos" aria-controls="p-videos">Vídeos<small id="n-videos"></small></button>
+    <button class="tab" role="tab" id="t-recursos" data-v="recursos" aria-controls="p-recursos">Descargas<span class="lg"> y recursos</span><small id="n-recursos"></small></button>
+  </div>
+</nav>
+<main class="wrap">
+  <section id="p-videos" role="tabpanel" aria-labelledby="t-videos"><div class="list" id="videos"><p class="empty">Cargando…</p></div></section>
+  <section id="p-recursos" role="tabpanel" aria-labelledby="t-recursos" hidden><div class="list" id="recursos"></div></section>
+</main>
+<footer><div class="wrap"><div class="soc" id="soc"></div>ChisgueteTech: ciberseguridad, Apple y soluciones IT, explicadas fácil.<br>Cada vídeo nuevo deja aquí sus enlaces.</div></footer>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=u=>/^(https?:\/\/|img\/)/.test(String(u||''))?esc(u):'#';
+const ic={
+  yt:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="4.5" width="21" height="15" rx="4.5" fill="currentColor"/><path d="M10 8.8v6.4l5.6-3.2z" fill="var(--g)"/></svg>',
+  tt:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h3a4.5 4.5 0 0 0 4 4v3a7.4 7.4 0 0 1-4-1.3V15a6 6 0 1 1-6-6v3.2a2.8 2.8 0 1 0 3 2.8z" fill="currentColor"/></svg>',
+  play:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z" fill="#06261a"/></svg>',
+  dl:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m-5-5 5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  cp:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>'
+};
+let D={canal:{},series:{},videos:[],recursos:[]};
+
+const board=$('board');
+const drawBoard=()=>{
+  const W=board.clientWidth,H=board.clientHeight;if(!W)return;
+  let s=7;const r=()=>(s=s*16807%2147483647)/2147483647;
+  const cx=W/2,cy=96;let p='',d='';
+  for(let i=0;i<14;i++){
+    const side=i%2?1:-1,y0=cy-50+i*9,len=60+r()*(W/2-110),bend=r()*60-30;
+    const x1=cx+side*(80+len*.35),x2=cx+side*(80+len),y2=y0+bend;
+    p+=`M${cx+side*62} ${y0}H${x1}L${x1+side*Math.abs(bend)} ${y2}H${x2}`;
+    d+=`<circle cx="${x2}" cy="${y2}" r="4"/>`;
+  }
+  const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let pulses='';
+  if(!still)for(let i=0;i<14;i+=3){
+    const side=i%2?1:-1,y0=cy-50+i*9;
+    pulses+=`<circle r="3.5" fill="#3EE6A0" filter="url(#glow)"><animateMotion dur="${3.2+i*.35}s" begin="${i*.4}s" repeatCount="indefinite" path="M${cx+side*62} ${y0}H${cx+side*(W/2)}"/></circle>`;
+  }
+  board.innerHTML=`<defs><filter id="glow"><feGaussianBlur stdDeviation="2.5"/></filter></defs><g opacity=".32"><path d="${p}" fill="none" stroke="#3EE6A0" stroke-width="2"/><g fill="#0b1210" stroke="#3EE6A0" stroke-width="2">${d}</g></g><g opacity=".9">${pulses}</g>`;
+};
+const ro=new ResizeObserver(drawBoard);ro.observe(board);
+
+const chip=k=>{const s=D.series?.[k];return s?`<span class="chip ${s.estilo==='cuaderno'?'estudio':'otra'}">${esc(s.nombre)}</span>`:''};
+const nb=k=>D.series?.[k]?.estilo==='cuaderno';
+
+function renderVideos(){
+  const v=D.videos||[],nuevos=v.filter(x=>!x.clasico),viejos=v.filter(x=>x.clasico);
+  const [top,...rest]=nuevos;
+  $('videos').innerHTML=v.length?(top?card(top,true):'')+(rest.length?`<h3 class="sh">Últimos vídeos</h3><div class="grid2">${rest.map(x=>card(x)).join('')}</div>`:'')
+    +(viejos.length?`<h3 class="sh">Clásicos del canal</h3><div class="grid2">${viejos.map(x=>card(x)).join('')}</div>`:''):'<p class="empty">Pronto, el primer vídeo.</p>';
+}
+function card(x,feat){
+    const n=(D.recursos||[]).filter(r=>r.video&&r.video===x.id).length;
+    return `<article class="card${feat?' feat':' mini'}" id="v-${esc(x.id)}">
+      <a class="thumb" href="${url(x.url)}" target="_blank" rel="noopener" aria-label="Ver en YouTube: ${esc(x.titulo)}">${x.miniatura?`<img src="${url(x.miniatura)}" alt="" ${feat?'':'loading="lazy"'}>`:''}<span class="play">${ic.play}</span></a>
+      <div class="body">
+        <div class="meta">${feat?'<span class="new">Nuevo vídeo</span>':''}${chip(x.serie)}${x.fecha?`<span>${esc(x.fecha)}</span>`:''}${x.vistas?`<span>· ${esc(x.vistas)}</span>`:''}</div>
+        <h2><a href="${url(x.url)}" target="_blank" rel="noopener">${esc(x.titulo)}</a></h2>
+        ${x.resumen?`<p>${esc(x.resumen)}</p>`:''}
+        <div class="acts"><a class="btn pri" href="${url(x.url)}" target="_blank" rel="noopener">${ic.yt}Ver en YouTube</a>${n?`<button class="btn sec" data-go="${esc(x.id)}">${ic.dl}Descargas (${n})</button>`:''}</div>
+      </div></article>`;
+}
+
+function renderRecursos(){
+  const r=D.recursos||[];
+  $('recursos').innerHTML=r.length?r.map((x,i)=>{
+    const vid=(D.videos||[]).find(v=>v.id===x.video);
+    const cp=x.tipo==='prompt'||x.tipo==='codigo';
+    const text=x.tipo==='prompt'?`<div class="prompt" id="pr-${i}">${esc(x.texto).replace(/\[([^\]]+)\]/g,'<mark>[$1]</mark>')}</div>`
+      :x.tipo==='codigo'?`<pre class="prompt code" id="pr-${i}">${esc(x.texto)}</pre>`:'';
+    const steps=x.pasos?.length?`<ol class="steps">${x.pasos.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>`:'';
+    const acts=cp
+      ?`<button class="btn pri" data-copy="${i}">${ic.cp}${esc(x.botonCopiar||'Copiar el prompt')}</button><span class="ok" id="ok-${i}" aria-live="polite"></span>`
+      :`${x.url?`<a class="btn pri" href="${url(x.url)}" target="_blank" rel="noopener">${ic.dl}${esc(x.boton||'Abrir')}</a>`:''}${x.url2?`<a class="btn sec" href="${url(x.url2)}" target="_blank" rel="noopener">${esc(x.boton2||'Más')}</a>`:''}`;
+    return `<article class="card res ${nb(x.serie)?'nb':''}" data-video="${esc(x.video||'')}">
+      <div class="body">
+        <div class="meta">${chip(x.serie)}<span>${esc(x.etiqueta||(x.tipo==='prompt'?'Prompt':x.tipo==='codigo'?'Comandos':'Descarga'))}</span></div>
+        <h2>${esc(x.titulo)}</h2>
+        ${x.descripcion?`<p>${esc(x.descripcion)}</p>`:''}
+        ${steps}${text}
+        <div class="acts">${acts}</div>
+        ${vid?`<div class="from">Del vídeo: <a href="${url(vid.url)}" target="_blank" rel="noopener">${esc(vid.titulo)}</a></div>`:''}
+      </div></article>`}).join(''):'<p class="empty">Aún no hay descargas.</p>';
+}
+
+function renderHead(){
+  const c=D.canal||{};
+  if(c.nombre){const m=/^(.*?)(Tech)$/.exec(c.nombre);$('nombre').innerHTML=m?`${esc(m[1])}<b>${esc(m[2])}</b>`:esc(c.nombre)}
+  if(c.lema)$('lema').textContent=c.lema;
+  $('cta').innerHTML=(c.youtube?`<a class="btn pri" href="${url(c.youtube)}?sub_confirmation=1" target="_blank" rel="noopener">${ic.yt}Suscríbete en YouTube</a>`:'')
+    +(c.tiktok?`<a class="btn sec" href="${url(c.tiktok)}" target="_blank" rel="noopener">${ic.tt}TikTok</a>`:'');
+  $('soc').innerHTML=(c.youtube?`<a href="${url(c.youtube)}" target="_blank" rel="noopener" aria-label="YouTube">${ic.yt}</a>`:'')+(c.tiktok?`<a href="${url(c.tiktok)}" target="_blank" rel="noopener" aria-label="TikTok">${ic.tt}</a>`:'');
+  $('n-videos').textContent=` ${(D.videos||[]).length}`;
+  $('n-recursos').textContent=` ${(D.recursos||[]).length}`;
+}
+
+function show(v,focusVideo){
+  if(v!=='recursos')v='videos';
+  for(const k of ['videos','recursos']){$('p-'+k).hidden=k!==v;$('t-'+k).setAttribute('aria-selected',k===v)}
+  const h=v==='videos'?location.pathname:'#'+v;
+  if((location.hash||'#videos')!=='#'+v||(v==='videos'&&location.hash))history.replaceState(null,'',h);
+  if(focusVideo){const el=document.querySelector(`#recursos [data-video="${CSS.escape(focusVideo)}"]`);if(el){el.scrollIntoView({block:'start'});for(const e of document.querySelectorAll(`#recursos [data-video="${CSS.escape(focusVideo)}"]`)){e.classList.remove('flash');void e.offsetWidth;e.classList.add('flash')}}}
+  else window.scrollTo({top:0});
+}
+
+document.addEventListener('click',async e=>{
+  const t=e.target.closest('[data-v],[data-go],[data-copy]');if(!t)return;
+  if(t.dataset.v)show(t.dataset.v);
+  else if(t.dataset.go)show('recursos',t.dataset.go);
+  else{
+    const i=t.dataset.copy,txt=D.recursos[i].texto,ok=$('ok-'+i);
+    try{await navigator.clipboard.writeText(txt);ok.textContent='Copiado ✓'}
+    catch{const s=getSelection(),rg=document.createRange();rg.selectNodeContents($('pr-'+i));s.removeAllRanges();s.addRange(rg);ok.textContent='Texto seleccionado: cópialo'}
+    setTimeout(()=>ok.textContent='',3000);
+  }
+});
+addEventListener('hashchange',()=>show(location.hash.slice(1)));
+
+fetch('data.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{D=j;renderHead();renderVideos();renderRecursos();show(location.hash.slice(1))})
+  .catch(()=>{$('videos').innerHTML='<p class="empty">No se han podido cargar los enlaces. Recarga la página.</p>';show('videos')});
+}
+</script>
+</body>
+</html>
